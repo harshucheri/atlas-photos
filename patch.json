@@ -1,0 +1,1177 @@
+{
+ "batch": "maps-mauritius",
+ "route": "google-maps",
+ "add_only": true,
+ "key": "link",
+ "strip": "remove every row whose set.photo_source is \"Google Maps place gallery\"",
+ "applies_to": "data/cities/*.json rows, matched on the exact full link value",
+ "note": "Second-pass photos from the Google Maps place page, added only where Wikimedia Commons had no usable file. User-contributed photos, no free licence: photo_source and credit say so. Images are 640 px wide WebP q72.",
+ "rows": [
+  {
+   "link": "https://www.google.com/maps/place/C+Beach+Club/data=!4m7!3m6!1s0x217c6e30da0d2101:0x4a08665b96268cf6!8m2!3d-20.5057933!4d57.4079315!16s%2Fg%2F1tfh1rl2!19sChIJASEN2jBufCER9owmlltmCEo",
+   "name": "C Beach Club",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/c-beach-club-bars-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "C Beach Club",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjo_JB33kdgic6PwZ6aFnIuQroQKLCifE-HLA6NAdHC9A34R53NyFpE6I03oCha1u75wDl_GVxtoSVdLExJk9yPR97X8SCu-TLbT1Xqy9nyrdu8mdgOPDrkiuDIUQjmK5q7oBY=w640",
+    "width": 640,
+    "height": 640,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Banana+Beach+Club/data=!4m7!3m6!1s0x217dab7855555555:0xb272bd04e86fb86e!8m2!3d-20.0099581!4d57.5831259!16s%2Fg%2F1hdzczx46!19sChIJVVVVVXirfSERbrhv6AS9crI",
+   "name": "Banana Beach Club",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/banana-beach-club-bars-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Banana Beach Club",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHTpPXPKGLy1bcegLl1Yx53ImXmwo2Ar75QsiW2FVn5iUMsVed7Urd5KepPjumSa7HYSeZ73ajjuUDFH4uqEph9P3o5-tk9wofy--tS8WeKCUneofkiK_g2Q5Tav3rbH7XCtsx=w640",
+    "width": 640,
+    "height": 960,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/One+Eye+Surfing+Spot/data=!4m7!3m6!1s0x217c6d19968cbf45:0x5fbb032f1e73d4a2!8m2!3d-20.4659091!4d57.3084295!16s%2Fg%2F1q5gswprq!19sChIJRb-MlhltfCERotRzHi8Du18",
+   "name": "One Eye Surfing Spot",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/one-eye-surfing-spot-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "One Eye Surfing Spot",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdKA3yK1pN72GnNterc2yTU9Iw5Qozp9MR1e-x1edoiYfRMfpbEc1GLDPuHhMX2Ko67D7Cru-DOb-4iYyDICgh-k6wSUKP8HMP1Tgez5kVQf1lfwZRMfJLD1IjNHuvcLUHJDAa=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Savinia+Beach/data=!4m7!3m6!1s0x217c89d1438a4891:0x71c7b3b83f525d79!8m2!3d-20.4896027!4d57.6463895!16s%2Fg%2F11mv4nxdh7!19sChIJkUiKQ9GJfCEReV1SP7izx3E",
+   "name": "Savinia Beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/savinia-beach-beaches.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Savinia Beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhqzVK000G_zeTB31TrdRTGYtsupPZwQFulYgap3y0emKseCCHFSzgrI2-vluDPRNcPJhkTF0D_K-SREf0B-1uFeq7OEZond9bV92ZNMGmIjmZIrUwEkF_j65OJsNakdpCB8GNEVZVOrpY=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Pointe+d%E2%80%99Esny+Beach/data=!4m7!3m6!1s0x217c8b50dcd3ee35:0x5b5610c4373da9b1!8m2!3d-20.4274357!4d57.7277245!16s%2Fg%2F11c1qqsbrp!19sChIJNe7T3FCLfCERsak9N8QQVls",
+   "name": "Pointe d’Esny Beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/pointe-d-esny-beach-beaches.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Pointe d’Esny Beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wig_wCVf58GJELArkYG_8XmbVgbWA0VDuayDVTjy2Te8fHITQ6pL9agKkPG-LkN-I37pszeFvcrgA8Qi8PwsyjumA7CbZUwWyhnHdhWY49-7wRC_qSER8jsrJw6kmlq4qDI_DS7=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Poste+Lafayette+Beach+View/data=!4m7!3m6!1s0x217cfdef6f36bee3:0x63d0e9acee52b835!8m2!3d-20.109148!4d57.746674!16s%2Fg%2F11h3x45pnk!19sChIJ4742b-_9fCERNbhS7qzp0GM",
+   "name": "Poste Lafayette Beach View",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/poste-lafayette-beach-view-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Poste Lafayette Beach View",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtyOegAZ-X4yIPk01Nj0BW7TmkIO5Yu1mazvO0wssCFXyy74eU7YdVNkJfaZkJd7wIIytScvPbSzY5vVhJVvNv6MjYfhyk22CR_TBsXrYPJTwD7sLhxePIp-BU5BVJRLFLQFyWvg=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Rivi%C3%A8re+Des+Galets+-+Beach/data=!4m7!3m6!1s0x217c6ff5362ba60b:0x9f51de31631162ed!8m2!3d-20.5028286!4d57.4534354!16s%2Fg%2F11rwq_n95d!19sChIJC6YrNvVvfCER7WIRYzHeUZ8",
+   "name": "Rivière Des Galets - Beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/rivi-re-des-galets-beach-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Rivière Des Galets - Beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSP4YKcUnMr_iHOMYvfmZ2crE2fvQL8cojyc6YNm9GchOm5ABD8ZxIhzePzSUi0e4OyBM982JKDzgUYp9qSVwhIgtK-WKzPU4ZoMggRjXNEVlOdB9rrheicnsQzILxp_txxKk75g=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Pointe+aux+canonniers+beach/data=!4m7!3m6!1s0x217dab87474a03e9:0x7bf0488da1dacfc2!8m2!3d-20.0033154!4d57.5693663!16s%2Fg%2F11tx0vx7p_!19sChIJ6QNKR4erfSERws_aoY1I8Hs",
+   "name": "Pointe aux canonniers beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/pointe-aux-canonniers-beach-beaches.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Pointe aux canonniers beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiH1MVRArfn0cfQunMswLEp4lOLhCuAJffoPfWECEOakiv8nm3eWGSKBzuKl31skvnyRPzM_h5_R6DHVp92OKzG2cU1_CqIve9cGceAZEEylYSmOVjgcSFknabKxL_nctcd6t4f=w640",
+    "width": 640,
+    "height": 968,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Anse+La+Raie+Beach/data=!4m7!3m6!1s0x217daa0e3476a239:0xc84ca26ef222a17!8m2!3d-19.9907125!4d57.6323949!16s%2Fg%2F11_rlczct!19sChIJOaJ2NA6qfSERFyoi7ybKhAw",
+   "name": "Anse La Raie Beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/anse-la-raie-beach-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Anse La Raie Beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZE0Vq1D9sbZU-TS7vaIUiZ-QZWqy885xvjN9QWoajYeOdQTT1iaIXfXBIpnP93CWhwTYfcJGGsOpDE5jJTpqtEzvmPiPpLo3uwP5FASxq9CpVdiYOAsFCXCbUaBUuzlbnxEQO=w640",
+    "width": 640,
+    "height": 461,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Albion+Beach+2/data=!4m7!3m6!1s0x217c45b0db6d9d11:0x4c66b014f5df0896!8m2!3d-20.2165303!4d57.4015015!16s%2Fg%2F11c5sbn_pc!19sChIJEZ1t27BFfCERlgjf9RSwZkw",
+   "name": "Albion Beach 2",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/albion-beach-2-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Albion Beach 2",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg53hcr3ZI9F5iLPleUzcxgjjulFhlYX5-i7LW4PRgA0e7JoJULpQWjl2jibCgxaY7wt0A6WaeQsxKt-24seb9iEUXbG74s_C47ybuVk3AJl9SZOxRgXAo2kX3gld3RDOgIDsf3=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Riambel+Beach/data=!4m10!3m9!1s0x217c654061aaaaab:0x3edab0935e933eef!5m2!4m1!1i2!8m2!3d-20.5185127!4d57.4853324!16s%2Fg%2F11c71nsrq8!19sChIJq6qqYUBlfCER7z6TXpOw2j4",
+   "name": "Riambel Beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/riambel-beach-beaches.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Riambel Public Beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiOHMF5hKTTgnfndqoLxSIosbOaQa--YiTJET_frvwYLWZX4xWQd8Mw8Sa_fJf1H1fxbhBNT5DHQQQo_7bj3EVGco-uSxyBCv2AQR4LsjwpSmLqFs8OjYkd8_5qc9rfs1ZIg6r1bQ=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Albion+Plage+Kot+Lescalier/data=!4m7!3m6!1s0x217c45bd4222b471:0x520e23e7ca49ecca!8m2!3d-20.2055604!4d57.4048512!16s%2Fg%2F11c2lr0xqq!19sChIJcbQiQr1FfCERyuxJyucjDlI",
+   "name": "Albion Plage Kot Lescalier",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/albion-plage-kot-lescalier-beaches.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Albion Plage Kot Lescalier",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfrwFmif3A4n769Y3RPwdDlCfcK-BUr4gSxojwHr49_U7Di-F_yXfg6BE4a5_Gq32RmCSVwYoY2posh55zawxfQpuSXRMISHSxGZPt4tRd-z-DH_raCFc-bnb1JDDLL7uN_gRQ=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Constance+Prince+Maurice,+Mauritius/data=!4m10!3m9!1s0x217cfc17f7e7d2c7:0x91d0b9bc7a5ddb96!5m2!4m1!1i2!8m2!3d-20.1496607!4d57.746158!16s%2Fg%2F1v4027xp!19sChIJx9Ln9xf8fCERlttdery50JE",
+   "name": "Constance Prince Maurice, Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/constance-prince-maurice-mauritius-belle-mare.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Constance Prince Maurice, Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJGhS7mXJoVNFBCXcw94TaWoxrL6JvGQWtT1y4yXzhlCxxlRXRMWypb7KZEemjHbLADp-L36qzki4mJlqlLGYV-REMRzrDiPQvS2EOm06mcjkNYGsELMGTEpvH73fPAtcLpO-q=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Solana+Beach+Mauritius/data=!4m10!3m9!1s0x217cfb87aa1c7e45:0xf50ae17a4df38e7b!5m2!4m1!1i2!8m2!3d-20.1766451!4d57.7704286!16s%2Fg%2F11b7cbgk28!19sChIJRX4cqof7fCERe47zTXrhCvU",
+   "name": "Solana Beach Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/solana-beach-mauritius-belle-mare.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Solana Beach Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgje5xKSzs2fvY0jGhox_1piUzCZ3Ee7QJyjzFdReKoKilvOzKEtSLjbHlL3hG5vTPoDQbqbYEZNAwcKeJ5-gjto0WpIEnyO1zlV6zfKl96NtCU_C6y4uNSLkqEKLn3Wz1Axpyi=w640",
+    "width": 640,
+    "height": 426,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Osaka+tropik+sushi+beach+flic+en+flac/data=!4m7!3m6!1s0x217c41003245f67d:0x8371611cffc1788b!8m2!3d-20.2831424!4d57.3653359!16s%2Fg%2F11vww58hd9!19sChIJffZFMgBBfCERi3jB_xxhcYM",
+   "name": "Osaka tropik sushi beach flic en flac",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/osaka-tropik-sushi-beach-flic-en-flac-flic-en-flac.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Osaka tropik sushi beach flic en flac",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhFebwOXhzNb8LvyMDw9u-Ti38uFOobPzcsYywan2D_K-ebZKJAk-N6nIxkS1eD2ivnhi1kciMQhaFrEnyZXqGiJm_zU4yDZUBeLfzNOjad5W5gmywLpLdMWxqzPrLDq3CgfVQCVA=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Explorers+Mauritius/data=!4m7!3m6!1s0x217c6c422bc81485:0x4f8114680c3db083!8m2!3d-20.4461809!4d57.3421985!16s%2Fg%2F11c48h49pc!19sChIJhRTIK0JsfCERg7A9DGgUgU8",
+   "name": "Explorers Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/explorers-mauritius-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Explorers Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjtO4OSkbtjCnwP1kxkizmBb-TrGtUeeHh-CoUSNFkKLLEFFwhJaxVt-e0NuxNX6g-bslNd7B4BNxkWRn4XqixySSKZzbMfcFKDaVq-n2L3NfjOYNjEsytS4ij5rt1U52_LfSFWoA=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Aircraft+Landing+Viewpoint/data=!4m7!3m6!1s0x217c8b9f80129223:0x8708b79838f89d35!8m2!3d-20.4206379!4d57.6636784!16s%2Fg%2F11ng58nwrb!19sChIJI5ISgJ-LfCERNZ34OJi3CIc",
+   "name": "Aircraft Landing Viewpoint",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/aircraft-landing-viewpoint-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Aircraft Landing Viewpoint",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilfoFNN6sLjAqK1oTNdKCL37A2VFxOPpvUTYzLOJ8rsr2LIT4bvRnT6QZJjWJqXxoFTXqSWepnCfe69_Go6I7yXVk_MjQsl_yn3aVCla1RS-wT4rnWN1edrbx-QKRhHeQIjxqS=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Maconde+Viewpoint/data=!4m7!3m6!1s0x217c6d9e014d6e0d:0x7b3d96698481f564!8m2!3d-20.4911109!4d57.371133!16s%2Fg%2F11fr1vyc4m!19sChIJDW5NAZ5tfCERZPWBhGmWPXs",
+   "name": "Maconde Viewpoint",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/maconde-viewpoint-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Maconde Viewpoint",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WilUXak-vuy5ws_8GcOJa8U2ZCOxd4hGMU0IOvJfN04CK1x7BiauaM0EqwoymlU2-GHbLUkBhgpMJ0sZto0bHcAHCe8VXmV6_oh9GLW_se2CAbucQ4X4wv3ZbI3W719zBUV7aWrMg=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Sodnac+Wellness+Park/data=!4m7!3m6!1s0x217c5b67d7af7e79:0x893e556bc82eccdc!8m2!3d-20.2758002!4d57.4877064!16s%2Fg%2F11c67m23rg!19sChIJeX6v12dbfCER3MwuyGtVPok",
+   "name": "Sodnac Wellness Park",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/sodnac-wellness-park-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Sodnac Wellness Park",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3TvWBd51LoCVU_5lXES-YIOdGqA0B5DMNdj0Opn7TXeOnrSZZTqVOS0dS88gR6jjiiDpVd_BZfuVmCpZJTWbZsxVpECvyBOxy2g26SI7vr2-b0OosRsdz05AKM3B9Vltlxehm=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Mare+Aux+Joncs,+Black+River+Gorges,+Mauritius+Waterfall/data=!4m7!3m6!1s0x217c686f376de653:0x2e87bf9294e3dc03!8m2!3d-20.3918097!4d57.4468828!16s%2Fg%2F11cs1wp0cv!19sChIJU-ZtN29ofCERA9zjlJK_hy4",
+   "name": "Mare Aux Joncs, Black River Gorges, Mauritius Waterfall",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/mare-aux-joncs-black-river-gorges-mauritius-waterfall-parks-and-viewpoints.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Mare Aux Joncs, Black River Gorges, Mauritius Waterfall",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHYGp6JzwMaygeY16meMD6qZVpPesPcbYbqvP9flZsjzUmSoeC_w1ZPL8GG1-ZZGgz0QZe6Wn57ZVCUJfwuDB0J3YGZdjqbLyTue3MyQgvFMgZfHHjgHqOr-JB4Yq67vNL5k0=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Black+River+Visitors+Centre/data=!4m7!3m6!1s0x217c684c42f8d48f:0x9ccdb7a7ef0a8aa5!8m2!3d-20.383602!4d57.4216686!16s%2Fg%2F1wyc6mj_!19sChIJj9T4QkxofCERpYoK76e3zZw",
+   "name": "Black River Visitors Centre",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/black-river-visitors-centre-parks-and-viewpoints.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Black River Visitors Centre",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhoKE3eniIIU937veQwF0iN6iEJ-rkLTH6xAnI34DP8ER8ZfXvQTJUdIW-wez413TJyzB_PpmahhhOW1n9uXRQgP3a1FlCKy3V2qbbsd1GzQAa4IHGPbqW_nrKoFQQYJ1MHq6HOcrKvpmIH=w640",
+    "width": 640,
+    "height": 296,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Sophie+Nature+Walk/data=!4m7!3m6!1s0x217c670d442512b1:0x79743cb77faee084!8m2!3d-20.3772308!4d57.4851069!16s%2Fg%2F11h045h59m!19sChIJsRIlRA1nfCERhOCuf7c8dHk",
+   "name": "Sophie Nature Walk",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/sophie-nature-walk-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Sophie Nature Walk",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzDdXebcBXMCVyVnkVWe8qakalUKgYSpeQHpMer_8XohsURBTn8TidKx2kJGbuEekkP-1nRxKM5j3tBC9w-gt0fNnMidrTS53vNumIlExFlR4WfTCn_Wn4GhCyLRPaRziq1CLslM0-YVc=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Malenga+View+Point/data=!4m7!3m6!1s0x217c5745162873d3:0x1b6744645f1c4e79!8m2!3d-20.1988231!4d57.5593713!16s%2Fg%2F11lkdwtn4t!19sChIJ03MoFkVXfCEReU4cX2REZxs",
+   "name": "Malenga View Point",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/malenga-view-point-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Malenga View Point",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjYcIXH4pWj2sE_zepic_L3SAOCte9Csdbfpw4E-RrZzq2ERHsCvmVkVyJe_DuTVeM93xhwA5Y0-Uw3RcJJokDvrAwyYwAtO8VhpXBMv4kVU8jLP_A2tOBeP5CeB4_jP2ayWL0B=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Eb%C3%A8ne+Recreational+Park/data=!4m7!3m6!1s0x217c5bb37fc28293:0x479ea9323278929f!8m2!3d-20.2395877!4d57.4799472!16s%2Fg%2F11m_zdqb10!19sChIJk4LCf7NbfCERn5J4MjKpnkc",
+   "name": "Ebène Recreational Park",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/eb-ne-recreational-park-parks-and-viewpoints.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Ebène Recreational Park",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgoZ9XXhDY_1SXf6Zd7V3IKHYq0l8CS2nLEnNdMl8SDA6xouhSIDeqfLW61ua7ejjsUBlvAMJMZTERdCtCbyHw3TQMz63UD1Q5u7mW3UYGQG9PHZDd2jo4YfOSRmfT6MeqIAYoy=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Riche+Fond+Spiritual+park/data=!4m7!3m6!1s0x217cf84512d530cb:0x4e9b7927f0838164!8m2!3d-20.2097932!4d57.6764911!16s%2Fg%2F11c2cwlp5p!19sChIJyzDVEkX4fCERZIGD8Cd5m04",
+   "name": "Riche Fond Spiritual park",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/riche-fond-spiritual-park-parks-and-viewpoints.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Riche Fond Spiritual park",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh30-5_SLdOyZvwucYwiyf0KK3pFpDy4so_7iFlzroYlZ5kbCs83VBOvqFtcxKclbxN1Olo1oiDI8rOVvRDgNIMa5CcpnyUZLJskVDxSp18JfYr1bu2_UoFBW8IwNHf6qm7v5kJ=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/La+Nicoli%C3%A8re+Viewpoint/data=!4m7!3m6!1s0x217c561599ee0acb:0xf05605365b33c212!8m2!3d-20.16247!4d57.6228699!16s%2Fg%2F11fy_1q5m1!19sChIJywrumRVWfCEREsIzWzYFVvA",
+   "name": "La Nicolière Viewpoint",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/la-nicoli-re-viewpoint-parks-and-viewpoints.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "La Nicolière Viewpoint",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVyKvpbA5F_wehQoIns7eoB-aIA6MGFcy7gwFzEtHwAxutFWhRNvKB3GBzV3DylavfTXlfEFvNxfkwoceNyuSSQs1cr4HCOBRTfe4-YknK3wlVMuSghVtAR5HasMWTf8twJ596=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Excursion+%C3%AEle+du+nord+%C3%A0+%C3%AEle+Maurice.+La+mouette/data=!4m7!3m6!1s0x217dabbf31c55a13:0xef50c55567ebe8ff!8m2!3d-19.9859675!4d57.6223399!16s%2Fg%2F11tpb5k9k3!19sChIJE1rFMb-rfSER_-jrZ1XFUO8",
+   "name": "Excursion île du nord à île Maurice. La mouette",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/excursion-le-du-nord-le-maurice-la-mouette-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Excursion île du nord à île Maurice. La mouette",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPhRVF0KfMu9wdqrgtCaEODDI735jNcUQwNRJwB8Kqn2BDWMw3e52LsJJxoI5C11VljFpVEYGVGZeDj3T2y4eQRNoX_AlRDKCuZj2l6xNXLExu1jEcEIcswS_Pf6HOPZpA3YQ=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Quad+Activities+%2FMauritius/data=!4m7!3m6!1s0x217cf9e203128905:0x81c15d71d3e67107!8m2!3d-20.1907187!4d57.7068317!16s%2Fg%2F11tcl_23sp!19sChIJBYkSA-L5fCERB3Hm03FdwYE",
+   "name": "Quad Activities /Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/quad-activities-mauritius-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Quad Activities /Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXmSkfYNw19MDN9lyp2H5p3lJ7JcWD5-3-mrW2ZU-wNznvVHdbpGt5wNlamS6gqU_k-bfZH7Gy3WEUZLqcHTXIG61t1yNReN3YCeXoNmiproruvMOLrKslTEnElKyl6mh9UvrbAg=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/One+Drop+Excursions+Mauritius/data=!4m7!3m6!1s0x217d01ec14dae483:0xe9361f5db7a2cb5e!8m2!3d-20.0054854!4d57.6646068!16s%2Fg%2F11srzlx4m7!19sChIJg-TaFOwBfSERXsuit10fNuk",
+   "name": "One Drop Excursions Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/one-drop-excursions-mauritius-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "One Drop Excursions Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgA-ysf584EEZNbDjGiVps53wczovgYyvbBV_N6I4tUczeBns09ilgLh8feVNZw-pkeZ3XjqULLu3cJPpAilAkislv6YGoJ67mLTe-qj_0gyPAiY6wwCmfCZpP2NUc04O4WHjPB=w640",
+    "width": 640,
+    "height": 1138,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Dolphin+Warrior+%28Dolphin+and+Whale+excursion%29/data=!4m7!3m6!1s0x217c6bb2e38af0df:0x7ea0d60f655fbe6c!8m2!3d-20.4382309!4d57.3524938!16s%2Fg%2F11shfnzgkv!19sChIJ3_CK47JrfCERbL5fZQ_WoH4",
+   "name": "Dolphin Warrior (Dolphin and Whale excursion)",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/dolphin-warrior-dolphin-and-whale-excursion-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Dolphin Warrior (Dolphin and Whale excursion)",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whe7JKgjGK_a0cs4uIyagIKNcT1q-glX28oDXH4Hg9XZ1hxKO8I13Q521vop_lnlpSGXq4oIRfplD21i03CCCRfhWp96Vr5uEvtoNsmXLtxX726ENn4G3HGEDcBeyzS8CSb3Fp1=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Whales+Watching+%26+Dolphins+Swimming+in+Mauritius+with+Matteo/data=!4m7!3m6!1s0x217c6d0e9a4de233:0xebdc5cb2b6158bec!8m2!3d-20.4538818!4d57.3123351!16s%2Fg%2F11j2zsyyhd!19sChIJM-JNmg5tfCER7IsVtrJc3Os",
+   "name": "Whales Watching & Dolphins Swimming in Mauritius with Matteo",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/whales-watching-dolphins-swimming-in-mauritius-with-matteo-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Whales Watching & Dolphins Swimming in Mauritius with Matteo",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRHDU5JmpVsRrQpMPJM_pOO07RW9CL9kq054rE4nShfPltPyhEA1Bfw2ze6q5IyZvaOBdseCjqLV9zNoAJ5WwVwEiGKFVOElwREc5UxjlTYdb-qhfxEBmW3D5Qwbhrn5NbcwrNx6nQI-_-=w640",
+    "width": 640,
+    "height": 560,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Ebony+Forest+Reserve+Chamarel/data=!4m7!3m6!1s0x217c6c0280939af9:0x16ed386c043cca80!8m2!3d-20.4371962!4d57.3719464!16s%2Fg%2F11f3xy02dn!19sChIJ-ZqTgAJsfCERgMo8BGw47RY",
+   "name": "Ebony Forest Reserve Chamarel",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/ebony-forest-reserve-chamarel-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Ebony Forest Reserve Chamarel",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiNWl11Oh43ejC3AQSOAc_6KVRFbgcan0ahK8Cq202_t0saE5rqSKZCcZZQhaE8hGi_RLOpogwh1mSkyhcP4rC7l96rT7eUDo1CDfP1lB6HHT_dt77AwxGI1yRbLlK3T33YwDY=w640",
+    "width": 640,
+    "height": 537,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/lagoonFLIGHT/data=!4m7!3m6!1s0x217c6d8176de5d3f:0x9e18baf789e54a77!8m2!3d-20.4842519!4d57.3536194!16s%2Fg%2F11fhz69yqt!19sChIJP13edoFtfCERd0rlife6GJ4",
+   "name": "lagoonFLIGHT",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/lagoonflight-sights-across-the-island.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "lagoonFLIGHT",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIjRAJX3VSmc7UGsl92lsyINCewFsjKq3mo0PsfwEUZD3IDfZeRVB-eFNMmvz9lnw_ZywcXoCYFNPtqBh0mFaw9GtP4lVjJR0ePo4fZN2weMmzui_jpPQqhVt7PwNL-TFLBOA=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Ben+Whale+Safari/data=!4m7!3m6!1s0x217c6ba738fd3227:0xf0e097454a93e319!8m2!3d-20.3644622!4d57.3717239!16s%2Fg%2F11vq_kybv4!19sChIJJzL9OKdrfCERGeOTSkWX4PA",
+   "name": "Ben Whale Safari",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/ben-whale-safari-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Ben Whale Safari",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiXN3qTy82pocnVM7cVLN3leK-oCz7D6pfvKAuKn7BctiIPf4e1SeUWJld5udb1Gtd3hM0ZrmBzhzMYjJrpYRR35wexB80pKDRCmgfq98ZYgCZe7S8_EFueJveC2TdIWwyvyuo=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Tino+Boats+5+island+tour+%26+Catamaran+Ile+aux+cerfs/data=!4m7!3m6!1s0x217cfb6c9e59ecb9:0xbcdddba13fb5b7f8!8m2!3d-20.2386962!4d57.7889184!16s%2Fg%2F11f9zrj3zw!19sChIJuexZnmz7fCER-Le1P6Hb3bw",
+   "name": "Tino Boats 5 island tour & Catamaran Ile aux cerfs",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/tino-boats-5-island-tour-catamaran-ile-aux-cerfs-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Tino Boats 5 island tour & Catamaran Ile aux cerfs",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjPJGHIdo1A1vak1jX73M3NngpXDas59oxlXFj6sDU_0XKAdEOG8PgJ9Ffp4N2F1zJ3VynF_pqJixJ1g8udWy2u2s4pLvteypr4XzX3aYu7KbOcX7z3rWVzwigYbCiqkQPv25_EooiEqfY=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Skydive+Mauritius/data=!4m7!3m6!1s0x217cff035c7e4051:0xe833201d923663e5!8m2!3d-20.1241283!4d57.6841354!16s%2Fg%2F1hdzkxqcr!19sChIJUUB-XAP_fCER5WM2kh0gM-g",
+   "name": "Skydive Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/skydive-mauritius-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Skydive Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUSrO28Ey9A1cNCyiwIlDMkRRanpPTVAXztMGk0nfzktmERKGxyrD0t64yFbNUpng5Fy5Z4UijyzWR824H0GLetX5D--hes-Qd-q8iIb3Oy5kQ2S2PQst-jTwV6VYho6Tvpp2QDTXc1YWA=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Macchab%C3%A9e+Viewpoint/data=!4m7!3m6!1s0x217c68679c629af7:0x4e55c75141e3ed35!8m2!3d-20.393453!4d57.4403986!16s%2Fg%2F1ts6dcvk!19sChIJ95pinGdofCERNe3jQVHHVU4",
+   "name": "Macchabée Viewpoint",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/macchab-e-viewpoint-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Macchabée Viewpoint",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUZY79jnnbuMqQdxQw-6XxoaBqjQaq-ADd5JxAOURhQYNQzIyvSi6jfaHlitTrE4kpdyB6Nj995foyFMKyXtbC85q5ZCL30DpjZhE237iUgjKwkdYK-U7h1nwCoVEhek3b3qRxvmH7f1UH=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/GRSE+Waterfall/data=!4m7!3m6!1s0x217cf08b514212e9:0x7327e632e8407936!8m2!3d-20.2804648!4d57.7747597!16s%2Fg%2F11c6wl2lc7!19sChIJ6RJCUYvwfCERNnlA6DLmJ3M",
+   "name": "GRSE Waterfall",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/grse-waterfall-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "GRSE Waterfall",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoDTazdfQcgnR4gLdDJjtmej5PJcHvhKHd90HRQRla_exyGbv9hIq6u57MjJnu3R5748NB_iHBbWTWAT9Cv4EWLPRfvRsbHHgxOAWEAAYSYU7g_mYMcDQnvWzWKoXA1mAx3w_2=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/LIONS+INTERACTION/data=!4m7!3m6!1s0x217c433d7d9aff9b:0x20ee9ef7c28d3402!8m2!3d-20.2961137!4d57.4078956!16s%2Fg%2F11fk4l6mhp!19sChIJm_-afT1DfCERAjSNwvee7iA",
+   "name": "LIONS INTERACTION",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/lions-interaction-sights-across-the-island.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "LIONS INTERACTION",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgc9lZck2xkhyEVos8EiUkLs9UA_V7Rtwnsob2334XPoUB2vca1yz-0qFTdFcHLureZWe3sXWaZwjDKWlpbUGRI88DGnaSoM6Vi-a_3kTGBoBYJssSwkCTcFUaW2PO0_QQKqF1Oug=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Bel+Ombre+Nature+Reserve/data=!4m7!3m6!1s0x217c6e35976021ff:0x40172ad12dff4294!8m2!3d-20.5009963!4d57.4406611!16s%2Fg%2F11c1xhpcwg!19sChIJ_yFglzVufCERlEL_LdEqF0A",
+   "name": "Bel Ombre Nature Reserve",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/bel-ombre-nature-reserve-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Bel Ombre Nature Reserve",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhiJr7vMNMOCJ0aXCUYrU43CDPge6zJWrjx0v1JMpmLfqFLEepWuHMmQ_fO7qoMuYhDhWZE9S8gl7MSjPPnWM4B176tVGzvrxTPG7XpoxVjeuVPXa9iMA5csDSJ6Aci8mSpMlVfbSEBw2g=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Lavilleon+Adventure+Park/data=!4m7!3m6!1s0x217c6dae8ade25f9:0xd53e245ebd4abc27!8m2!3d-20.4500471!4d57.3729977!16s%2Fg%2F11fhv3spwb!19sChIJ-SXeiq5tfCERJ7xKvV4kPtU",
+   "name": "Lavilleon Adventure Park",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/lavilleon-adventure-park-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Lavilleon Adventure Park",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjogjJuWFu1akgz4KeGg-dlCEhzX1EQQBHSDUA4eYMWai5Iv3aydfakWTkWW0DYNcyaRGBYPPXQxZDexe3glDtm7MJGD65t_8cfWgGpSJQ4Gb-HaalTb4hJqX-ZXecnTsc1usIm=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Bagatelle+Mall+by+Ascencia/data=!4m7!3m6!1s0x217c5af2ad52164f:0x650b09b881245953!8m2!3d-20.2251114!4d57.4965345!16s%2Fg%2F1thrgbcj!19sChIJTxZSrfJafCERU1kkgbgJC2U",
+   "name": "Bagatelle Mall by Ascencia",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/bagatelle-mall-by-ascencia-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Bagatelle Mall by Ascencia",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjj5qwG5zIYcNPz2JmWVwVo86dNcMaPw7lXT2rf6S2Q44AZhn9Wr_SVeBxH3XGTdqp3qd5-xVyyO5VKNOGEfNwV0kCEGpJ5lkrJzIPr6Upeml5UR96YkD3c3QHQsXdjXm60Q6awecMOiEKa=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/La+Vanille+Nature+Park/data=!4m7!3m6!1s0x217c63855bdf78f5:0x5c23907b4daeeb0c!8m2!3d-20.4992338!4d57.563272!16s%2Fg%2F121kwy0f!19sChIJ9XjfW4VjfCERDOuuTXuQI1w",
+   "name": "La Vanille Nature Park",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/la-vanille-nature-park-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "La Vanille Nature Park",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WirjqXLMjOYswnJq6VUVrgNkSlJ2UZuZwGkILbOLRb9E6Ul9q7wWF6fzA8uMQy67rurkafhPzpKLqRjV1GX2CS31E7bSqQaVf4bltQldAkLxwDiBK2T8VPdpPMI8JQwaPcsmSHrieOrw7pB=w640",
+    "width": 640,
+    "height": 427,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Curious+Mauritius/data=!4m7!3m6!1s0x217c6ec7ab247273:0xc3b152faafaf7d45!8m2!3d-20.4386944!4d57.390268!16s%2Fg%2F1pv6y5ckr!19sChIJc3Ikq8dufCERRX2vr_pSscM",
+   "name": "Curious Mauritius",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/curious-mauritius-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Curious Mauritius",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh1hhSU_2huLEKf89uAlqQPx2Zfkwxf57pE4QP3cAzdwuK2KL0-YSLbLlDQpeR3SEWS_oAsU_ZTacxe-mtoHjyuFGf9RffijsuRQ1eEt4wzhXKpamVyHEPSJ2eJuNyhUlHYFCkgBw=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Blue+Aliz%C3%A9+Catamaran+Ile+aux+Cerfs/data=!4m7!3m6!1s0x217cfa8cf5e628f9:0x56fb95acc1a8e5f5!8m2!3d-20.2438906!4d57.7873984!16s%2Fg%2F11g875q0n6!19sChIJ-Sjm9Yz6fCER9eWowayV-1Y",
+   "name": "Blue Alizé Catamaran Ile aux Cerfs",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/blue-aliz-catamaran-ile-aux-cerfs-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Blue Alizé Catamaran Ile aux Cerfs",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtkICHUcGrqUaJNGWcuuZKw-irETkMrIJ3UJjDfbaxS6ANriFLbSnSJovediLSw9j7LFRkkdhHV1_pves4b1STlbFvuEz7ngGz1tUp4dEH18WgDoUJoVxlrwq1E82Mq-DqgTjA=w640",
+    "width": 640,
+    "height": 360,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Solar+Sea+Walk,+Underseawalk+Ltd/data=!4m7!3m6!1s0x217dab08e49a7167:0xe42a9fc321aaec78!8m2!3d-20.0099894!4d57.5830305!16s%2Fg%2F1hdzc18st!19sChIJZ3Ga5AirfSEReOyqIcOfKuQ",
+   "name": "Solar Sea Walk, Underseawalk Ltd",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/solar-sea-walk-underseawalk-ltd-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Solar Sea Walk, Underseawalk Ltd",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4hp45M9iZhRCH3qvsPMz7ZSOCut8h3cFRSKEqFsOSxpQQl2XuzNOauk3b2b29Ectno7s2Xp3fnrJOMNVivX2hzlQx31UHYLa7NtkyPr_d6Fxpd7AVYZMw_UR10QWig9NG62g=w640",
+    "width": 640,
+    "height": 356,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Ile+aux+Cerfs+beach/data=!4m7!3m6!1s0x217cf00a62f92109:0x672bd7887686b162!8m2!3d-20.2668926!4d57.8056799!16s%2Fg%2F11c2ptcdxp!19sChIJCSH5YgrwfCERYrGGdojXK2c",
+   "name": "Ile aux Cerfs beach",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/ile-aux-cerfs-beach-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Ile aux Cerfs beach",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhfgboKtX1l5GU2BlWV_XP2wpAy_ODxLb_-lZnDWkUGKVscAjI-lF59rKiklUk0d6HfByFP7iIA_JmHwdqObKjUM2GYnKa261bSSwfnObKVoR9NEgqfzoiKMALk2kM0oaDsRSQfCg=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Mah%C3%A9bourg+Waterfront/data=!4m7!3m6!1s0x217cf4cab3ba2f2f:0x7b96907dee645562!8m2!3d-20.4050275!4d57.7097567!16s%2Fg%2F11f1jx9838!19sChIJLy-6s8r0fCERYlVk7n2Qlns",
+   "name": "Mahébourg Waterfront",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/mah-bourg-waterfront-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Mahébourg Waterfront",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgvAiYwtrUs0egNYPKLyqvLRYUvycgHYurhmfMNEplO1fwlaFIa-U0qNphrQ1viyJskDMiIf5r-uDIBJhkfUxH4AQ-sYGXtfRxr9r0DsJ4nMqI1-DsWOU1ZxdYOpJdIbXF2uF4=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Safari+Adventures/data=!4m7!3m6!1s0x217c43a272e07f09:0x91b9395e9074e1a9!8m2!3d-20.290437!4d57.40318!16s%2Fg%2F1tgwk2d3!19sChIJCX_gcqJDfCERqeF0kF45uZE",
+   "name": "Safari Adventures",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/safari-adventures-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Safari Adventures",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhAcVGshjsa-1wfPZAOnteWD3bIjNSrza8pBr0OxzFpwIwX-jTv3yPsML2YhC8g6aGx8Au78qUY5w7Tp3FVltTviUZXNWXtJdDPcXfeJ7gz1yhAwivu1m0unTZg7_rsN2VqkvE=w640",
+    "width": 640,
+    "height": 426,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Aquacity+Belle+Mare+Watersports/data=!4m7!3m6!1s0x217cfb14e7cd139f:0xc0ed656df2306cdf!8m2!3d-20.1962179!4d57.7749207!16s%2Fg%2F11f5tvy643!19sChIJnxPN5xT7fCER32ww8m1l7cA",
+   "name": "Aquacity Belle Mare Watersports",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/aquacity-belle-mare-watersports-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Aquacity Belle Mare Watersports",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjBAwk13z9_M77dYs85fw_C5lZQQmBEp5XhpbM8rlmMIfhbt7dkGp-9knKsENcnlEpvWgiPQuBKqG8N80AzO9PfIFSp9M42xNVduFJOW6jUeCN4T-0ylpY4xL0fFOop0-5O6WS3=w640",
+    "width": 640,
+    "height": 426,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Aquaventure+Ltd./data=!4m7!3m6!1s0x217cfc784d5f23d5:0xcc27cb37eeee94ca!8m2!3d-20.176102!4d57.769972!16s%2Fg%2F11b73kszlj!19sChIJ1SNfTXj8fCERypTu7jfLJ8w",
+   "name": "Aquaventure Ltd.",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/aquaventure-ltd-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Aquaventure Ltd.",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhXS1cV-uuJSHsewkZfOp6v9BeCh3O9v1u_Il-Ch5PmK4U27YOm1yiX-57zOYZkbVO6gqFoCSn7BeYoFwfJaYTPBSg37cLG9h1V4I9xxRNCdo8r0r05RtyADtjDKBRrIZPRb-BnFvan5pM=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/Frederick+Hendrick+Museum/data=!4m7!3m6!1s0x217cf462988444b1:0x59da84f6bea12b58!8m2!3d-20.3749337!4d57.7220329!16s%2Fg%2F11g6jjtpd1!19sChIJsUSEmGL0fCERWCuhvvaE2lk",
+   "name": "Frederick Hendrick Museum",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/frederick-hendrick-museum-sights-across-the-island.jpg",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "Frederick Hendrick Museum",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg5uUpTnOoAFWr6hTNhLEElL2iMk5c5eaw15eVjfRmftefWsoe53Kpt6rH6t9xfWB8XWoaxFuKleYAjZYFuawHFdpTMlsg3Mtlv5iZIU6GzsxAK2nMz-WrNUc2Qn4P_HXvqmOXBwlR4Hss=w640",
+    "width": 640,
+    "height": 480,
+    "commons_reason": "no_hits"
+   }
+  },
+  {
+   "link": "https://www.google.com/maps/place/La+Cave+Madame/data=!4m7!3m6!1s0x217cfe65f7aa36f3:0xfa32021feaa71acd!8m2!3d-20.1113051!4d57.7184665!16s%2Fg%2F1z3tbb737!19sChIJ8zaq92X-fCERzRqn6h8CMvo",
+   "name": "La Cave Madame",
+   "city": "Mauritius",
+   "city_file": "data/cities/mauritius.json",
+   "set": {
+    "photo_file": "photos/mauritius/la-cave-madame-sights-across-the-island.webp",
+    "photo_source": "Google Maps place gallery",
+    "credit": "Google Maps contributor",
+    "image_license": "",
+    "image_source": "https://www.google.com/maps/place/?q=place_id:"
+   },
+   "source": {
+    "route": "google-maps-place",
+    "place_id": "",
+    "page_title": "La Cave Madame",
+    "image_url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUhz-4eEdxijskpqDIc9HKP5ElCftLKz0ysVv0imZHkXVyJxUImRNYfN2xbmwhufZEJ8UIlzpHCLQaZ1GxbbdbuvFrawaEeFzUO4bUHqWsj7tA2BFG10ejEyQWGYAL_oJc9K0=w640",
+    "width": 640,
+    "height": 853,
+    "commons_reason": "no_hits"
+   }
+  }
+ ]
+}
